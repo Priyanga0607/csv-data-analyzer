@@ -1,0 +1,20 @@
+CSV DATA ANALYSIS REPORT
+------------------------
+
+Total Sales: 165000.0
+Average Sales: 33000.0
+Max Sale: 60000.0
+Min Sale: 0.0
+
+Category-wise Sales:
+Category
+Electronics    150000.0
+Furniture       15000.0
+Name: Sales, dtype: float64
+
+Top Products:
+Product
+Laptop    120000.0
+Phone      30000.0
+Table      15000.0
+Name: Sales, dtype: float64
